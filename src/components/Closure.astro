@@ -1,0 +1,152 @@
+---
+import "../styles/global.css";
+
+const title = "Octopus Control cierra sus puertas";
+const description =
+  "Octopus Control cierra sus puertas tras dos años por dificultades técnicas. Gracias por todo.";
+const canonicalURL = new URL("/", Astro.site);
+const socialImage = new URL("/hero.webp", Astro.site).href;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={socialImage} />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="Octopus Control" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/webp" href="/octopus-control-icon.webp" />
+    <link rel="apple-touch-icon" href="/octopus-control-icon.webp" />
+    <meta name="theme-color" content="#033746" />
+  </head>
+  <body>
+    <main class="closure">
+      <div class="closure-bg" aria-hidden="true">
+        <img src="/hero.webp" alt="" width="3056" height="3056" />
+        <div class="closure-overlay"></div>
+        <div class="closure-particles"></div>
+      </div>
+
+      <section class="closure-card animate-fadeInUp">
+        <img
+          src="/logo-horizontal.webp"
+          alt="Octopus Control"
+          class="closure-logo"
+          width="2100"
+          height="700"
+        />
+        <h1>Octopus Control cierra sus puertas</h1>
+        <p>
+          Octopus Control cierra sus puertas tras dos años por dificultades
+          técnicas. Puedes saber más de la persona detrás del e-commerce y sus
+          proyectos actuales en{" "}
+          <a href="https://martinezharo.com">martinezharo.com</a>
+        </p>
+        <p class="closure-thanks">¡Muchas gracias por todo!</p>
+        <a href="https://martinezharo.com" class="btn btn-primary btn-lg">
+          Visitar martinezharo.com
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </section>
+    </main>
+  </body>
+</html>
+
+<style>
+  .closure {
+    position: relative;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: grid;
+    place-items: center;
+    padding: var(--space-xl) var(--space-md);
+    overflow: hidden;
+  }
+
+  .closure-bg {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+  }
+
+  .closure-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .closure-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      135deg,
+      rgba(3, 55, 70, 0.9) 0%,
+      rgba(3, 55, 70, 0.7) 40%,
+      rgba(5, 85, 112, 0.8) 100%
+    );
+  }
+
+  .closure-particles {
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 20% 30%, rgba(182, 219, 225, 0.3) 0%, transparent 25%),
+      radial-gradient(circle at 80% 70%, rgba(182, 219, 225, 0.2) 0%, transparent 30%);
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .closure-card {
+    width: 100%;
+    max-width: 600px;
+    padding: var(--space-2xl) var(--space-xl);
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid rgba(182, 219, 225, 0.5);
+    border-radius: var(--radius-2xl);
+    box-shadow: var(--shadow-2xl);
+    text-align: center;
+  }
+
+  .closure-logo {
+    width: min(280px, 80%);
+    margin: 0 auto var(--space-xl);
+  }
+
+  h1 {
+    font-size: clamp(1.75rem, 5vw, 2.5rem);
+    margin-bottom: var(--space-lg);
+  }
+
+  p {
+    color: var(--color-gray-700);
+    font-size: 1.0625rem;
+    line-height: 1.7;
+  }
+
+  p a {
+    color: var(--color-primary-light);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .closure-thanks {
+    margin: var(--space-lg) 0 var(--space-xl);
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--color-primary);
+  }
+</style>

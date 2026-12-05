@@ -4,12 +4,11 @@
     "version": "0.0.1",
     "scripts": {
         "dev": "astro dev",
-        "build": "astro check && pnpm lint && astro build && pnpm test:build-smoke",
+        "build": "astro check && pnpm lint && astro build",
         "preview": "astro preview",
         "astro": "astro",
         "deploy": "pnpm build && wrangler pages deploy dist --project-name octopus-control-astro",
         "test": "vitest run",
-        "test:build-smoke": "vitest run --config vitest.build.config.ts",
         "test:watch": "vitest",
         "sync:catalog": "node scripts/sync-catalog.mjs",
         "check": "astro check",
